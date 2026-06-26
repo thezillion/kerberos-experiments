@@ -1,0 +1,9 @@
+principals:
+  - name: alice
+    password: alice-secret
+  - name: bob
+    password: bob-secret
+  - name: pkuser
+    password: pkuser-secret
+    pkinit:
+      cert_subject: "CN=pkuser@TOY.LAB"

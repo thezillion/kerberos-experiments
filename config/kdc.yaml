@@ -1,0 +1,15 @@
+realm: TOY.LAB
+listen: 127.0.0.1:8888
+ticket_lifetime: 8h
+renew_lifetime: 168h
+clock_skew: 5m
+require_preauth: true
+allow_pkinit: true
+allowed_enctypes:
+  - 18
+default_etype: 18
+forwardable: true
+renewable: true
+keytab: data/toy.lab.keytab
+principals: config/principals.yaml
+pkinit_ca_cert: data/ca.pem

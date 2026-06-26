@@ -1,0 +1,6 @@
+/bin/
+*.keytab
+*.pem
+*.csr
+*.key
+.DS_Store
